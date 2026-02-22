@@ -1,0 +1,42 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Oswald:wght@400;500;700&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Oswald", sans-serif;
+  --color-ascend-dark: #050505;
+  --color-ascend-gold: #ffd700;
+  --color-ascend-amber: #ffaa00;
+  --radius-card: 1.5rem;
+}
+
+body {
+  background-color: var(--color-ascend-dark);
+  color: #ffffff;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  /* Smoother GSAP scrolling */
+  scroll-behavior: smooth;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-display);
+  text-transform: uppercase;
+}
+
+/* Smooth image rendering */
+img,
+video {
+  image-rendering: auto;
+  display: block;
+}
+
+/* GSAP ScrollTrigger doesn't work with CSS scroll-behaviour on the root for scrubs */
+html {
+  scroll-behavior: auto;
+}
